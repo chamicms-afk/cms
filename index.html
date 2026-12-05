@@ -4142,8 +4142,8 @@
       body .text-neutral-600, body .text-neutral-700, body .text-neutral-800,
       body .text-slate-300, body .text-slate-400, body .text-gray-500,
       body .text-gray-600 { color:#000000 !important; }
-     /* Tagline Blue to Light Blue Gradient */
-	#main-header p.bg-gradient-to-r {
+    /* Tagline Blue to Light Blue Gradient */
+	#main-header .cms-tagline-gradient {
     background: linear-gradient(
         90deg,
         #0000FF 0%,
@@ -4151,11 +4151,12 @@
         #87CEFA 100%
     ) !important;
 
+    display: inline-block !important;
     -webkit-background-clip: text !important;
     background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
     color: transparent !important;
-	}	
+	}
     </style>
     <script id="cms-requested-service-buttons">
       function showServiceGroup(group) {
