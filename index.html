@@ -761,7 +761,7 @@
                                 <span class="font-black text-base sm:text-xl tracking-tight text-black group-hover:text-sky-600 transition-colors">CHAMI MULTI SHOP</span>
                                 <span class="hidden sm:inline-block bg-sky-50 text-sky-700 text-[10px] font-bold px-2 py-0.5 rounded-md border border-sky-200 uppercase">Maggona</span>
                             </div>
-                            <p class="text-[9px] sm:text-xs font-extrabold bg-gradient-to-r from-blue-700 via-sky-500 to-sky-200 bg-clip-text text-transparent line-clamp-1">Beyond the Page, Beyond the Connection</p>
+                            <p class="cms-tagline-gradient text-[9px] sm:text-xs font-extrabold line-clamp-1">Beyond the Page, Beyond the Connection</p>
                         </div>
                     </a>
 
@@ -4142,8 +4142,19 @@
       body .text-neutral-600, body .text-neutral-700, body .text-neutral-800,
       body .text-slate-300, body .text-slate-400, body .text-gray-500,
       body .text-gray-600 { color:#000000 !important; }
-      /* Keep the signature line in its requested blue-to-light-blue gradient */
-      #main-header .bg-gradient-to-r.from-blue-700 { background-image:linear-gradient(90deg,#1d4ed8 0%,#38bdf8 58%,#bae6fd 100%) !important; }
+      /* Tagline blue to light-blue gradient */
+      #main-header .bg-gradient-to-r.from-blue-700 {
+      background-image: linear-gradient(
+        90deg,
+        #0000FF 0%,
+        #008CFF 50%,
+        #87CEFA 100%
+    ) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+   }
     </style>
     <script id="cms-requested-service-buttons">
       function showServiceGroup(group) {
